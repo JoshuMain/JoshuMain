@@ -1,5 +1,5 @@
 # About Me:
-Founder and lead developer at indie studio MainSoftworks, most of my programming is propietary for the company! <br> - We build privacy first performant apps <br> - Fast and unique websites through Main Webworks <br> - Wacky fun-filled games <br><br>My personal projects can be found here! Mostly vintage tech and experiments someone may wish to use!
+Founder and lead developer at indie studio MainSoftworks, most of my programming is proprietary for the company! <br> - We build privacy first performant apps <br> - Fast and unique websites through Main Webworks <br> - Wacky fun-filled games <br><br>My personal projects can be found here! Mostly vintage tech and experiments someone may wish to use!
 
 
 ## Socials:
